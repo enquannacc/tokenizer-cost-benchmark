@@ -1,0 +1,34 @@
+{
+  "prose_en": {
+    "chars": 498,
+    "cl100k_base": 98,
+    "o200k_base": 98,
+    "cpt_cl100k": 5.082,
+    "naive_chars4": 125,
+    "err_pct": 27.6
+  },
+  "prose_zh": {
+    "chars": 472,
+    "cl100k_base": 490,
+    "o200k_base": 339,
+    "cpt_cl100k": 0.963,
+    "naive_chars4": 118,
+    "err_pct": -75.9
+  },
+  "json": {
+    "chars": 500,
+    "cl100k_base": 174,
+    "o200k_base": 179,
+    "cpt_cl100k": 2.874,
+    "naive_chars4": 125,
+    "err_pct": -28.2
+  },
+  "code": {
+    "chars": 497,
+    "cl100k_base": 151,
+    "o200k_base": 151,
+    "cpt_cl100k": 3.291,
+    "naive_chars4": 125,
+    "err_pct": -17.2
+  }
+}

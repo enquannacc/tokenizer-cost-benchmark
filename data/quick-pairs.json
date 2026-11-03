@@ -1,0 +1,52 @@
+[
+ {
+  "pair": "Makefile",
+  "formal_chars": 113,
+  "formal_tokens": 41,
+  "formal_cpt": 2.76,
+  "english_chars": 261,
+  "english_tokens": 50,
+  "english_cpt": 5.22,
+  "token_saving_pct": 18.0
+ },
+ {
+  "pair": "systemd unit",
+  "formal_chars": 173,
+  "formal_tokens": 48,
+  "formal_cpt": 3.6,
+  "english_chars": 236,
+  "english_tokens": 47,
+  "english_cpt": 5.02,
+  "token_saving_pct": -2.1
+ },
+ {
+  "pair": "crontab",
+  "formal_chars": 105,
+  "formal_tokens": 39,
+  "formal_cpt": 2.69,
+  "english_chars": 183,
+  "english_tokens": 36,
+  "english_cpt": 5.08,
+  "token_saving_pct": -8.3
+ },
+ {
+  "pair": "nginx location",
+  "formal_chars": 108,
+  "formal_tokens": 38,
+  "formal_cpt": 2.84,
+  "english_chars": 212,
+  "english_tokens": 43,
+  "english_cpt": 4.93,
+  "token_saving_pct": 11.6
+ },
+ {
+  "pair": "JSON log line",
+  "formal_chars": 111,
+  "formal_tokens": 44,
+  "formal_cpt": 2.52,
+  "english_chars": 136,
+  "english_tokens": 35,
+  "english_cpt": 3.89,
+  "token_saving_pct": -25.7
+ }
+]

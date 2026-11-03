@@ -1,0 +1,14 @@
+{
+ "n": 555,
+ "cl100k_median_cpt": 4.377,
+ "o200k_median_cpt": 4.406,
+ "by_kind": {
+  "prose": {
+   "cl": 4.377,
+   "o2": 4.406,
+   "n": 555
+  }
+ },
+ "per_sample_o200k_delta_pct_median": -0.54,
+ "batch_delta_pct": -0.97
+}
