@@ -6,6 +6,7 @@ A measurement of how badly the common `chars / 4` token estimate fails on real p
 and which content types fail in which direction.
 
 **Online version:** https://aisubtools.xyz/tokenizer-benchmark/
+**Try it on your own prompts:** https://aisubtools.xyz/llm-token-counter/ (exact BPE counts for GPT-5, GPT-4o and o-series)
 **Raw dataset:** [`data/token-bench-10k.csv`](data/token-bench-10k.csv) (10,000 rows, 305 KB)
 
 ---
